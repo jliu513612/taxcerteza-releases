@@ -5,10 +5,10 @@ Repositorio de lanzamientos oficiales de **[Tax Certeza](https://taxcerteza.mx/)
 ## Descarga y verificación
 
 - **Página oficial y descargas (30 días gratis sin registro ni tarjeta):** https://taxcerteza.mx/#descargar
-- **[Descargas de la versión 1.0.56](https://github.com/jliu513612/taxcerteza-releases/releases/tag/v1.0.56)**
-  - `TaxCerteza_Setup_1.0.56.exe` — Instalador de escritorio (1 equipo)
-  - `TaxCerteza_1.0.56.zip` — Paquete portátil sin instalador
-  - `TaxCerteza_Host_Setup_1.0.56.exe` — Servidor multi-puesto en red local para despachos. Actualice primero el Host y después los puestos.
+- **[Descargas de la versión 1.0.56.1](https://github.com/jliu513612/taxcerteza-releases/releases/tag/v1.0.56.1)**
+  - `TaxCerteza_Setup_1.0.56.1.exe` — Instalador de escritorio (1 equipo)
+  - `TaxCerteza_1.0.56.1.zip` — Paquete portátil sin instalador
+  - `TaxCerteza_Host_Setup_1.0.56.1.exe` — Servidor multi-puesto en red local para despachos. Actualice primero el Host y después los puestos.
 - **Historial de versiones y notas de lanzamiento:** https://taxcerteza.mx/novedades/
 - **Precios de referencia (MXN, CFDI sin límite):** https://taxcerteza.mx/#precios
 
